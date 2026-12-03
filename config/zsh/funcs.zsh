@@ -1,8 +1,8 @@
-function mkcd() {
+function mkcd () {
   mkdir -p "$@" && cd "$_";
 }
 
-function hgrep() {
+function hgrep () {
     fc -Dlim "*$@*" 1
 }
 

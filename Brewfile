@@ -34,6 +34,8 @@ brew "libusb"
 brew "dfu-util"
 # Load/unload environment variables based on $PWD
 brew "direnv"
+# Command-line EPUB reader
+brew "epr"
 # Identify or delete duplicate files
 brew "fdupes"
 # Firebase command-line tools
@@ -44,8 +46,6 @@ brew "fzf"
 brew "gawk"
 # GNU compiler collection
 brew "gcc"
-# Interact with Google Gemini AI models from the command-line
-brew "gemini-cli"
 # Distributed revision control system
 brew "git"
 # Core application library for C
@@ -165,6 +165,8 @@ brew "tdewolff/tap/minify", trusted: true
 brew "tinygo-org/tools/tinygo", trusted: true
 # Memory training application
 cask "anki"
+# Terminal interface for Antigravity agents
+cask "antigravity-cli"
 # Cross platform SQL editor and database management app
 cask "beekeeper-studio"
 # E-books management software
@@ -179,41 +181,76 @@ cask "fastmail"
 cask "figma"
 # Web browser
 cask "firefox"
+# Monospaced coding typeface with ligatures and Nerd Fonts icons
 cask "font-cascadia-code-nf"
+# Serif text face designed by Matthew Carter for low-resolution printing
 cask "font-charter"
+# Consolas with Powerline status line symbols
 cask "font-consolas-for-powerline"
+# Monospaced typeface by Alan Dague-Greene
 cask "font-courier-prime"
+# Monospaced Courier variant for source code
 cask "font-courier-prime-code"
+# Medium and semibold weights of the Courier Prime screenplay typeface
 cask "font-courier-prime-medium-and-semi-bold"
+# Sans serif companion to the Courier Prime screenplay typeface
 cask "font-courier-prime-sans"
+# Cousine patched with Nerd Fonts developer icons
 cask "font-cousine-nerd-font"
+# Old-style serif typeface with variable weight
 cask "font-crimson-pro"
+# Monospaced typeface by Colophon Foundry
 cask "font-dm-mono"
+# Geometric sans serif typeface with variable weight and optical size
 cask "font-dm-sans"
+# Transitional serif typeface by Colophon Foundry
 cask "font-dm-serif-text"
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
+# Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
+# Monospaced companion to Fira Sans for source code
 cask "font-fira-mono"
+# Fira patched with Nerd Fonts developer icons
 cask "font-fira-mono-nerd-font"
+# Humanist sans serif typeface for Latin, Greek and Cyrillic
 cask "font-fira-sans"
+# Monospaced typeface designed for writing and reading code
 cask "font-google-sans-code"
+# Google Sans Code patched with Nerd Fonts developer icons
 cask "font-googlesanscode-nerd-font"
+# Monospaced typeface for Latin and Cyrillic
 cask "font-ibm-plex-mono"
+# Monospaced typeface by Raph Levien
 cask "font-inconsolata"
+# Sans serif designed for interface text on screens
 cask "font-inter"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Humanist sans serif typeface by Łukasz Dziedzic
 cask "font-lato"
 cask "font-noto-mono"
+# Noto patched with Nerd Fonts developer icons
 cask "font-noto-nerd-font"
+# Monospaced Noto typeface for Latin, Greek and Cyrillic
 cask "font-noto-sans-mono"
+# Humanist sans serif typeface for Latin, Greek and Cyrillic
 cask "font-open-sans"
+# Monospaced typeface for Latin and Cyrillic
 cask "font-pt-mono"
+# Humanist sans serif typeface for Latin and Cyrillic
 cask "font-pt-sans"
+# Transitional serif typeface for Latin and Cyrillic
 cask "font-pt-serif"
+# Neo-grotesque sans serif typeface for Latin, Greek and Cyrillic
 cask "font-roboto"
+# Neo-grotesque sans serif typeface for Latin, Greek and Cyrillic
 cask "font-roboto-flex"
+# Monospaced typeface for Latin, Greek and Cyrillic
 cask "font-roboto-mono"
+# Roboto Mono patched with Nerd Fonts developer icons
 cask "font-roboto-mono-nerd-font"
+# Geometric slab serif typeface for Latin, Greek and Cyrillic
 cask "font-roboto-slab"
 # Free and open-source image editor
 cask "gimp"

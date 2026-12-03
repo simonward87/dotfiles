@@ -2,13 +2,15 @@
 # terminal session is started.
 
 function () {
-    local configs="$HOME/.config/zsh"
+    local cfg="$HOME/.config/zsh"
 
     # Variables sourced first as they are a dependency for other configs
-    source "$configs/vars.zsh"
+    source "$cfg/vars.zsh"
 
-    for file in $configs/*.zsh; do
-        if [[ "$file" == "$configs/vars.zsh" ]]; then continue; fi
+    for file in $cfg/*.zsh; do
+        [[ $file == $cfg/vars.zsh ]] && continue
+        [[ $file == $cfg/cs50.zsh ]] && continue
+
         source $file
     done
 }

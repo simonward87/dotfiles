@@ -31,3 +31,7 @@ if exists brew; then
     HELPDIR=$(command brew --prefix)/share/zsh/help
     alias help=run-help
 fi
+
+if exists http-status; then
+    alias hs=http-status
+fi
