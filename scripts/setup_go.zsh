@@ -3,11 +3,9 @@
 echo "\n<<< Installing Go CLI Tools >>>\n"
 
 
-# TODO: remove plugins managed by Mason
 if exists go; then
     packages=(
         github.com/cespare/reflex
-        github.com/fatih/gomodifytags
         github.com/jackc/tern/v2
         github.com/skip2/go-qrcode/...
         github.com/spf13/cobra-cli
