@@ -33,5 +33,4 @@ do
     npm install --global "$package"
 done
 
-echo "Global NPM packages installed:"
-npm list --global --depth=0
+echo "Global NPM packages installed:" && npm list --global --depth=0
