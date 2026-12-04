@@ -130,8 +130,8 @@ brew "sqlite-analyzer"
 brew "stylua"
 # User interface to the TELNET protocol
 brew "telnet"
-# Simplified and community-driven man pages
-brew "tldr"
+# Official tldr client written in Rust
+brew "tlrc"
 # Terminal multiplexer
 brew "tmux"
 # Program that allows you to count code, quickly
